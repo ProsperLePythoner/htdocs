@@ -1,0 +1,348 @@
+/* =================================
+   1. GLOBAL STYLES
+================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+input,
+select,
+textarea,
+button {
+    font: inherit;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =================================
+   2. REGISTRATION PAGE
+================================= */
+
+.register-page {
+    background: linear-gradient(135deg,
+            #e7f1f4,
+            #b8d4df,
+            #edf4f6);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.register-container {
+    width: 100%;
+    max-width: 760px;
+
+    background: #ffffff;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    border: 8px solid #39778a;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.form-title {
+    text-align: center;
+    color: #326b8a;
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+.register-form {
+    width: 100%;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-group>label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #326b8a;
+}
+
+.form-group input:not([type="radio"]):not([type="checkbox"]):not([type="range"]),
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+
+    border: 1px solid #d9e2e7;
+    border-radius: 5px;
+
+    background: #ffffff;
+
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #299b82;
+    box-shadow: 0 0 0 2px rgba(41, 155, 130, 0.12);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group input[type="range"] {
+    width: 100%;
+    accent-color: #299b82;
+    margin-top: 8px;
+}
+
+.form-group input[type="file"] {
+    font-size: 12px;
+}
+
+.choice-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.choice-group label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    color: #444444;
+}
+
+.choice-group input {
+    accent-color: #299b82;
+}
+
+.register-button {
+    display: block;
+    width: 100%;
+
+    margin-top: 25px;
+    padding: 12px;
+
+    border: none;
+    border-radius: 5px;
+
+    background: #299b82;
+    color: #ffffff;
+
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: background 0.2s ease;
+}
+
+.register-button:hover {
+    background: #21816c;
+}
+
+.form-footer {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 20px;
+    color: #666666;
+}
+
+.form-footer a {
+    color: #299b82;
+    font-weight: bold;
+}
+
+
+/* =================================
+   3. LOGIN PAGE
+================================= */
+
+.login-page {
+    background: #202020;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+}
+
+.login-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 430px;
+
+    background: #ffffff;
+
+    padding: 35px;
+
+    border-radius: 24px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+}
+
+.app-icon {
+    width: 40px;
+    height: 40px;
+
+    background: #3479e9;
+    color: #ffffff;
+
+    border-radius: 9px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 20px;
+}
+
+.app-icon span {
+    font-size: 22px;
+}
+
+.login-card h2 {
+    font-size: 24px;
+    color: #202020;
+    margin-bottom: 8px;
+}
+
+.login-description {
+    color: #777777;
+    font-size: 13px;
+    margin-bottom: 28px;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.login-form .form-group>label {
+    color: #333333;
+    font-size: 13px;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 12px;
+
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+
+    outline: none;
+}
+
+.login-form input:focus {
+    border-color: #3479e9;
+    box-shadow: 0 0 0 2px rgba(52, 121, 233, 0.12);
+}
+
+.password-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.password-heading label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.password-heading a {
+    font-size: 11px;
+    color: #3479e9;
+}
+
+.login-button {
+    width: 100%;
+    padding: 12px;
+
+    background: #3479e9;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 6px;
+
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: background 0.2s ease;
+}
+
+.login-button:hover {
+    background: #2463c9;
+}
+
+.login-footer {
+    text-align: center;
+    font-size: 12px;
+    color: #777777;
+    margin-top: 25px;
+}
+
+.login-footer a {
+    color: #3479e9;
+    font-weight: bold;
+}
+
+
+/* =================================
+   4. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 600px) {
+
+    .register-page {
+        padding: 15px;
+    }
+
+    .register-container {
+        padding: 20px;
+        border-width: 5px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+
+    .login-card {
+        padding: 25px;
+    }
+
+}
